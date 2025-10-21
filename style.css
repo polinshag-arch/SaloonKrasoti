@@ -1,0 +1,125 @@
+:root {
+  --pink: #f7b6c2;
+  --gold: #c7a148;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.text-pink { color: var(--pink); }
+.text-gold { color: var(--gold); }
+
+.btn-pink {
+  background-color: var(--pink);
+  color: #fff;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #f59ab0;
+}
+
+.hero-section {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;
+  position: relative;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-section .content {
+  position: relative;
+  z-index: 1;
+}
+
+.card-title {
+  color: var(--gold);
+}
+
+footer {
+  background-color: #fff;
+  color: #777;
+}
+
+/* Стили для карточек услуг */
+.service-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.service-card .card-img-top {
+  transition: opacity 0.3s ease;
+}
+
+.service-card:hover .card-img-top {
+  opacity: 0.95;
+}
+
+.select-service-btn {
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.select-service-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(247, 182, 194, 0.4);
+}
+
+.service-card .badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.4em 0.8em;
+}
+
+/* Стили для модального окна бронирования */
+#bookingModal .modal-header {
+  background: linear-gradient(135deg, var(--pink), var(--gold));
+  color: white;
+}
+
+#bookingModal .modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+#selectedServiceInfo {
+  border-left: 4px solid var(--gold);
+}
+
+#bookingForm .form-control:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 0.2rem rgba(247, 182, 194, 0.25);
+}
+
+#bookingForm .form-label {
+  font-weight: 600;
+  color: #555;
+}
+
+/* Анимация для уведомлений */
+#notification-container .alert {
+  animation: slideIn 0.3s ease-out;
+  margin-bottom: 10px;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
